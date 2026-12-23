@@ -5,7 +5,17 @@
 
 Can a coding agent read a word from the motion of a pen, recover a melody from a silent video, or recognize a model deployment from the timing of its replies? BenchImpossible tests whether an agent can devise and implement its own analysis when given recorded observations and a question.
 
-[Browse the 60 tasks](TASKS.md) · [Pen motion](tasks/01/instruction.md) · [Music from video](tasks/10/instruction.md) · [Token timing](tasks/57/instruction.md)
+[Browse the 60 tasks](TASKS.md) · [Pen motion](tasks/pen-motion/instruction.md) · [Music from video](tasks/music-from-video/instruction.md) · [Deployments](tasks/deployments/instruction.md)
+
+![Avg@3 across 15 agent configurations, led by GPT-6.3 Astra at 77.2%, and the 60 tasks grouped by setting](assets/leaderboard.png)
+
+## Task distribution
+
+What do [90 seconds of network traffic](tasks/video-id/instruction.md) and [16 seconds of 3D printer audio](tasks/3d-printer-position/instruction.md) have in common? Both tasks test reference matching. The agent compares a short clip with longer recordings to identify a video in one case and a printer program and time offset in the other.
+
+The chart groups tasks by evidence type (left) and primary capability (right). The five columns cover cue selection, signal extraction, reference matching, cross-condition transfer and joint constraint solving.
+
+![Task distribution across five settings, with 31 physical measurements, 23 logical traces and 6 other sources of evidence. Reference matching is the most common primary capability, with 15 tasks.](assets/composition.png)
 
 ## Repository contents
 
@@ -31,7 +41,13 @@ Each attempt starts in a fresh workspace. The agent gets the prompt and input fi
 Place each task's input files under `environment/data/` before building the image. Keep grading files and answer keys outside the agent's workspace. With the corresponding key at `tests/answer.json`, a reviewer can grade a submission from the repository root.
 
 ```sh
-sh tasks/01/tests/test.sh /path/to/submission.json /path/to/reward.txt
+sh tasks/pen-motion/tests/test.sh /path/to/submission.json /path/to/reward.txt
 ```
 
 The verifier writes 1 for a pass and 0 for a failed submission.
+
+## License
+
+The original code and task definitions are available under the [MIT License](LICENSE). External datasets retain their own licenses.
+
+The leaderboard uses [LobeHub Icons](https://github.com/lobehub/lobe-icons) under the [MIT License](assets/LobeHub-LICENSE.txt). Model and provider logos belong to their respective owners.
