@@ -1,5 +1,7 @@
 # BenchImpossible
 
+English | [简体中文](README_cn.md)
+
 **Big Agent is Watching You**
 *An Empirical Study of Things That Should Probably Not Work*
 
