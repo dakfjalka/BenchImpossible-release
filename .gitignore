@@ -1,0 +1,24 @@
+# Evaluation inputs, answer keys and local runs
+/tasks/*/environment/data/
+/tasks/*/tests/*.json
+!/tasks/*/tests/rule.json
+**/answer.json
+**/answers.json
+*.jsonl
+*.log
+*.npz
+*.npy
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc
+/board/
+/runs/
+/archive/
+/review/
+/evaluations/
+/results60/
+/output/
+/work/
+/tmp/
