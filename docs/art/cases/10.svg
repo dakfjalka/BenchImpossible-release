@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" shape-rendering="crispEdges">
+ <title>Music from a bag of chips</title>
+ <defs>
+  <pattern id="seam" width="6" height="4" patternUnits="userSpaceOnUse"><path fill="#182451" d="M0 0h2v4H0z"/></pattern>
+  <g id="chip">
+   <path fill="#a03a26" d="M6 0h14v2h5v3h3v9h-3v3h-4v2H8v-2H4v-3H1V5h2V2h3z"/>
+   <path fill="#ffb22f" d="M7 2h12v2h5v2h2v6h-3v3h-4v2H9v-2H5v-2H3V6h2V4h2z"/>
+   <path fill="#ffef82" d="M7 2h12v2h4v2h-8v2h-5v2H7v3H4V6h1V4h2z"/>
+   <path fill="#e57a21" d="M8 11h3v2H8zm6-3h3v2h-3zm6 3h2v2h-2z"/>
+  </g>
+ </defs>
+ <path fill="#16224c" d="M19 11h53v3h3v9h-2v8h2v8h2v17h-2v9h-2v7h3v13H18V72h2v-7h-2v-7h-2V37h2v-7h2v-6h-3V14h2z"/>
+ <path fill="#ff5044" d="M21 14h50v8h-2v11h3v8h2v13h-2v10h-3v9h3v9H21v-8h3V63h-3v-6h-2V39h2v-7h3V22h-3z"/>
+ <path fill="#bb2a48" d="M62 20h7v13h3v9h2v12h-2v10h-3v10H29v-3h20v-3h9v-4h6v-6h3V39h-3V29h-2z"/>
+ <path fill="#ffe778" d="M21 14h50v5H21zm0 62h51v6H21z"/>
+ <path fill="url(#seam)" d="M21 14h50v4H21zm0 64h51v4H21z"/>
+ <path fill="#ff9883" d="M24 21h8v4h-4v9h-3v8h-4v-9h3zm-3 34h4v8h-4zm4 8h4v6h-4z"/>
+ <path fill="#ffcd45" d="M19 40h10v-3h9v-3h14v-3h12v-2h6v26h-8v4H51v3H36v3H25v-2h-4v-6h-2z"/>
+ <path fill="#263575" d="M19 44h10v-3h9v-3h14v-3h12v-2h7v8h3v11h-9v3H52v3H39v3H23v-4h-4z"/>
+ <use href="#chip" transform="translate(30 40) rotate(-22 15 9)"/>
+ <use href="#chip" transform="translate(39 45) rotate(23 15 9)"/>
+ <path fill="#fff9ec" d="M38 23h6v3h-6zm-3 3h3v5h-3zm22 34h3v3h-3zm-4 3h4v3h-4z"/>
+ <path fill="#20306b" d="M74 3h17v15h-2v2h-6v-2h-2v-4h2v-2h5V8H77v13h-2v2h-6v-2h-2v-4h2v-2h5zM6 25h3v2h5v4H9v10H7v2H1v-2H0v-4h2v-2h4z"/>
+ <path fill="#674bce" d="M87 32h3v4h4v3h-4v4h-3v-4h-4v-3h4zM6 57h3v4h4v3H9v4H6v-4H2v-3h4zM83 62h3v9h-2v2h-5v-2h-1v-3h2v-2h3z"/>
+</svg>
