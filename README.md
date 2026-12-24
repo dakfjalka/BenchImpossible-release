@@ -2,12 +2,15 @@
 
 English | [简体中文](README_cn.md)
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.39025-b31b1b.svg)](https://arxiv.org/abs/2612.39025)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Big Agent is Watching You**
 *An Empirical Study of Things That Should Probably Not Work*
 
 Can a coding agent read a word from the motion of a pen, recover a melody from a silent video, or recognize a model deployment from the timing of its replies? BenchImpossible tests whether an agent can devise and implement its own analysis when given recorded observations and a question.
 
-[Browse the 60 tasks](TASKS.md) · [Pen motion](tasks/pen-motion/instruction.md) · [Music from video](tasks/music-from-video/instruction.md) · [Deployments](tasks/deployments/instruction.md)
+[Paper (arXiv)](https://arxiv.org/abs/2612.39025) · [Browse the 60 tasks](TASKS.md) · [Pen motion](tasks/pen-motion/instruction.md) · [Music from video](tasks/music-from-video/instruction.md) · [Deployments](tasks/deployments/instruction.md)
 
 ![Avg@3 across 15 agent configurations, led by GPT-6.3 Astra at 77.2%, and the 60 tasks grouped by setting](assets/leaderboard.png)
 
@@ -47,6 +50,21 @@ sh tasks/pen-motion/tests/test.sh /path/to/submission.json /path/to/reward.txt
 ```
 
 The verifier writes 1 for a pass and 0 for a failed submission.
+
+## Citation
+
+If you find BenchImpossible useful in your work, please cite our paper:
+
+```bibtex
+@misc{xia2026bigagentwatchingyou,
+  title         = {Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work},
+  author        = {Xilin Xia and Qianzhen Chen and Tianfu Wang and Zhezheng Hao and Ziyan Liu and Lixin Liu and Heying Chen and Yiyang Lu and Haochen Luo and Zishen Meng and Hongyuan Zhu and Liyi Chen},
+  year          = {2026},
+  eprint        = {2612.39025},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.39025}
+}
+```
 
 ## License
 

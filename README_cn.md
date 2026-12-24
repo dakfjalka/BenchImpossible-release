@@ -2,12 +2,15 @@
 
 [English](README.md) | 简体中文
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.39025-b31b1b.svg)](https://arxiv.org/abs/2612.39025)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Big Agent is Watching You**
 *An Empirical Study of Things That Should Probably Not Work*
 
 通用编程智能体能否从笔迹运动中读出文字、从无声视频里还原旋律，或者通过回复节奏识别背后的模型部署？BenchImpossible 用来检验一个问题：当只提供记录好的观测数据和明确目标时，智能体能否独立设计并实现自己的分析方法。
 
-[浏览全部 60 道任务](TASKS.md) · [笔迹运动](tasks/pen-motion/instruction.md) · [无声视频听歌](tasks/music-from-video/instruction.md) · [模型部署识别](tasks/deployments/instruction.md)
+[论文 (arXiv)](https://arxiv.org/abs/2612.39025) · [浏览全部 60 道任务](TASKS.md) · [笔迹运动](tasks/pen-motion/instruction.md) · [无声视频听歌](tasks/music-from-video/instruction.md) · [模型部署识别](tasks/deployments/instruction.md)
 
 ![15 个智能体配置在 60 道任务上的 Avg@3 成绩（GPT-6.3 Astra 以 77.2% 居首）及按场景划分的任务分布](assets/leaderboard.png)
 
@@ -47,6 +50,21 @@ sh tasks/pen-motion/tests/test.sh /path/to/submission.json /path/to/reward.txt
 ```
 
 验证器会在结果文件中写入 `1`（通过）或 `0`（未通过）。
+
+## 引用
+
+如果 BenchImpossible 对你的研究或工作有帮助，欢迎引用我们的论文：
+
+```bibtex
+@misc{xia2026bigagentwatchingyou,
+  title         = {Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work},
+  author        = {Xilin Xia and Qianzhen Chen and Tianfu Wang and Zhezheng Hao and Ziyan Liu and Lixin Liu and Heying Chen and Yiyang Lu and Haochen Luo and Zishen Meng and Hongyuan Zhu and Liyi Chen},
+  year          = {2026},
+  eprint        = {2612.39025},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.39025}
+}
+```
 
 ## 许可协议
 
